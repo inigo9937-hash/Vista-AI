@@ -1,0 +1,6 @@
+{
+  "name": "VistaIA",
+  "description": "Asistente visual en tiempo real con cámara externa USB-C o interna, guía de voz en español, modo paseo continuo y pantalla negra de bolsillo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

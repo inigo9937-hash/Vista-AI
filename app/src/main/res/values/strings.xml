@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">VistaIA</string>
+    <string name="subtitle_assistant">Asistente visual en tiempo real</string>
+    <string name="badge_ai_ready">IA Lista</string>
+    <string name="badge_usb_detected">USB-C Detectada</string>
+
+    <string name="camera_section_title">Cámara activa (USB-C / Externa)</string>
+    <string name="camera_refresh">Actualizar cámaras</string>
+    <string name="camera_none_found">No se encontraron cámaras disponibles</string>
+    <string name="camera_label_usb_external">Cámara USB-C Externa</string>
+    <string name="camera_label_back">Cámara Trasera</string>
+    <string name="camera_label_front">Cámara Frontal</string>
+    <string name="camera_label_generic">Cámara %1$s</string>
+    <string name="camera_preview_desc">Vista previa de la cámara en directo</string>
+    <string name="camera_select_hint">Seleccionar cámara</string>
+
+    <string name="permission_camera_title">Permiso de cámara necesario</string>
+    <string name="permission_camera_body">Concede acceso a la cámara para usar tu microcámara USB-C o las cámaras del teléfono y describir tu entorno.</string>
+    <string name="permission_camera_button">Conceder permiso de cámara</string>
+    <string name="permission_audio_denied">Permiso de micrófono denegado. Actívalo en Ajustes para preguntar por voz.</string>
+
+    <string name="action_describe_now">Describir entorno ahora</string>
+    <string name="action_describe_sub">1 toque · Análisis inmediato</string>
+    <string name="action_voice_question">Preguntar por voz</string>
+    <string name="action_voice_listening">Escuchando tu pregunta…</string>
+    <string name="action_continuous_off">Modo paseo continuo: APAGADO</string>
+    <string name="action_continuous_on">Modo paseo continuo: ACTIVO</string>
+    <string name="action_continuous_sub">Escaneo automático cada 4 s</string>
+    <string name="action_pocket_shield">Pantalla negra de bolsillo</string>
+    <string name="action_pocket_sub">Ahorro OLED · Bloqueo de toques</string>
+
+    <string name="status_idle">Listo</string>
+    <string name="status_analyzing">Analizando</string>
+    <string name="status_listening">Escuchando</string>
+    <string name="status_continuous">Paseo activo</string>
+    <string name="status_clear_quiet">Despejado (silencio activo)</string>
+    <string name="status_error">Aviso</string>
+
+    <string name="log_initial">Conecta tu microcámara USB-C o usa la cámara del móvil y pulsa un botón para empezar.</string>
+    <string name="log_analyzing">Analizando entorno…</string>
+    <string name="log_listening">Escuchando pregunta en español…</string>
+    <string name="log_question_prefix">Pregunta: \"%1$s\"</string>
+    <string name="log_camera_error">Error al abrir la cámara: %1$s</string>
+    <string name="log_no_frame">Esperando fotograma de la cámara…</string>
+
+    <string name="tts_analyzing">Analizando</string>
+    <string name="tts_continuous_on">Modo paseo activado</string>
+    <string name="tts_continuous_off">Modo paseo desactivado</string>
+    <string name="tts_pocket_on">Modo bolsillo activado. Doble toque en pantalla para salir.</string>
+    <string name="tts_pocket_off">Modo bolsillo desactivado</string>
+    <string name="tts_speech_unavailable">El reconocimiento de voz no está disponible en este dispositivo.</string>
+    <string name="tts_speech_retry">No te he entendido bien. Pulsa preguntar por voz e inténtalo de nuevo.</string>
+    <string name="tts_speed_label">Velocidad voz</string>
+
+    <string name="pocket_title">Modo bolsillo activo</string>
+    <string name="pocket_subtitle">Pantalla negra OLED · Toques bloqueados</string>
+    <string name="pocket_unlock_hint">Doble toque en cualquier parte de la pantalla para salir</string>
+    <string name="pocket_accessibility_desc">Modo bolsillo activo. Pantalla bloqueada contra toques accidentales. Haz doble toque para desbloquear.</string>
+
+    <string name="error_ai_timeout">La respuesta de visión tardó demasiado. Inténtalo de nuevo.</string>
+    <string name="error_ai_generic">Error al analizar la imagen: %1$s</string>
+    <string name="error_ai_empty">No se recibió descripción del entorno.</string>
+</resources>
